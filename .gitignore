@@ -1,3 +1,29 @@
+# Dependencies
 node_modules/
+Frontend/node_modules/
+
+# Build output
 dist/
+Frontend/dist/
+build/
+
+# Python caches & virtualenvs
+__pycache__/
+Backend/app/__pycache__/
+Backend/app/*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Environment files
 .env
+Frontend/.env
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
